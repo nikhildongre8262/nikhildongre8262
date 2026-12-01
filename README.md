@@ -3,7 +3,7 @@
 ### CSE Graduate | Aspiring Cybersecurity Professional
 
 I'm a Computer Science & Engineering graduate (2026) building my skills in
-**Cybersecurity, Computer Networking, Linux, Cloud Computing, and Python Machine Learning**.
+**Cybersecurity, Computer Networking, Linux, Cloud Computing, and Python**.
 
 I'm focused on developing practical, hands-on skills through labs, projects,
 CTFs, and security-focused learning.
