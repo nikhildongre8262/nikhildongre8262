@@ -53,6 +53,8 @@ CTFs, and security-focused learning.
 - JavaScript
 - HTML/CSS
 - Bash
+- Power Shell
+- Visual Studio Code
 ---
 ## 🚀 Featured Projects
 
