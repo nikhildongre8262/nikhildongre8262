@@ -31,6 +31,7 @@ CTFs, and security-focused learning.
 - Networking & Security Fundamentals
 - Linux Security Fundamentals
 - Vulnerability Assessment
+- Windows
 
 ### Networking
 - OSI & TCP/IP Models
