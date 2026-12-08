@@ -69,6 +69,7 @@ Coming soon...
 
 ### 📊 Existing CSE Projects
 
+- SENTRIX : Network Monitoring Dashboard
 - 📈 Capital Asset Pricing Model (CAPM) Dashboard
 - 🐍 Python Data Analysis Projects
 - 📊 Data Visualization Projects
