@@ -55,7 +55,8 @@ CTFs, and security-focused learning.
 - Bash
 - Power Shell
 - Visual Studio Code
-- Kali Linux 
+- Kali Linux
+- Git Bash
 ---
 ## 🚀 Featured Projects
 
