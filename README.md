@@ -72,7 +72,6 @@ Coming soon...
 
 - 📈 SENTRIX : Network Monitoring Dashboard
 - 📈 Capital Asset Pricing Model (CAPM) Dashboard
-- 🐍 Python Data Analysis Projects
-- 📊 Data Visualization Projects
+- Smart Log Book | Mern Stack Project 
 
 ---
