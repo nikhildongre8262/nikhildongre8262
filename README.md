@@ -57,16 +57,6 @@ CTFs, and security-focused learning.
 - Visual Studio Code
 - Kali Linux
 - Git Bash
----
-## 🚀 Featured Projects
-
-### 🔐 Cybersecurity Projects
-Coming soon...
-
-- Network Security Lab
-- Vulnerability Assessment Lab
-- Web Security Testing Lab
-- Linux Security Lab
 
 ### 📊 Existing CSE Projects
 
