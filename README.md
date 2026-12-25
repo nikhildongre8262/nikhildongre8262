@@ -32,6 +32,7 @@ CTFs, and security-focused learning.
 - Linux Security Fundamentals
 - Vulnerability Assessment
 - Windows
+- Kali Linux
 
 ### Networking
 - OSI & TCP/IP Models
