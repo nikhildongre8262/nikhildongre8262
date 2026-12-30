@@ -60,7 +60,7 @@ CTFs, and security-focused learning.
 - Git Bash
 
 ### 📊 Existing CSE Projects
-
+- Active Directory Homelab - Windows 11
 - 📈 SENTRIX : Network Monitoring Dashboard
 - 📈 Capital Asset Pricing Model (CAPM) Dashboard
 - Smart Log Book | Mern Stack Project 
